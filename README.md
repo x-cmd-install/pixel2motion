@@ -32,22 +32,22 @@ Total: **10,189** lines of code across **21** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,792 · **Forks**: 226 · **Open issues**: 6 · **Contributors**: 2
+- **Stars**: 2,795 · **Forks**: 226 · **Open issues**: 7 · **Contributors**: 2
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 2 · **Open PRs**: 2 · **Closed issues**: 2 · **Open issues**: 4 · **Commits**: 34
+- **Releases**: 0 · **Merged PRs**: 2 · **Open PRs**: 2 · **Closed issues**: 2 · **Open issues**: 5 · **Commits**: 34
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 0 | 0 | 0 | 0 | 5 |
-| last60d | 2026-10-13 | 0 | 0 | 1 | 0 | 0 | 5 |
-| 90d | 2026-09-13 | 0 | 0 | 1 | 0 | 0 | 5 |
-| last180d | 2026-06-15 | 0 | 1 | 2 | 2 | 3 | 12 |
-| 360d | 2025-12-17 | 0 | 2 | 2 | 2 | 4 | 32 |
-| last720d | 2024-12-22 | 0 | 2 | 2 | 2 | 4 | 34 |
+| 30d | 2026-11-13 | 0 | 0 | 0 | 0 | 1 | 5 |
+| last60d | 2026-10-14 | 0 | 0 | 1 | 0 | 1 | 5 |
+| 90d | 2026-09-14 | 0 | 0 | 1 | 0 | 1 | 5 |
+| last180d | 2026-06-16 | 0 | 1 | 2 | 2 | 4 | 11 |
+| 360d | 2025-12-18 | 0 | 2 | 2 | 2 | 5 | 32 |
+| last720d | 2024-12-23 | 0 | 2 | 2 | 2 | 5 | 34 |
 
 ## Improve this data
 
@@ -58,4 +58,4 @@ Install metadata for pixel2motion lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:00:08Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:51:32Z._
