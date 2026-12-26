@@ -14,15 +14,15 @@ x install pixel2motion
 
 ## Code insight
 
-Total: **10,189** lines of code across **21** files in the top 5 languages.
+Total: **12,858** lines of code across **31** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Html | 7,343 | 0 | 3 | 2 |
-| Python | 2,309 | 13 | 291 | 10 |
-| JavaScript | 533 | 1 | 34 | 1 |
+| Python | 4,600 | 52 | 625 | 20 |
+| JavaScript | 716 | 20 | 50 | 2 |
+| Json | 195 | 0 | 0 | 6 |
 | Yaml | 4 | 0 | 0 | 1 |
-| Markdown | 0 | 620 | 232 | 7 |
 
 ## Source
 
@@ -32,22 +32,22 @@ Total: **10,189** lines of code across **21** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,822 · **Forks**: 230 · **Open issues**: 7 · **Contributors**: 2
+- **Stars**: 2,829 · **Forks**: 231 · **Open issues**: 7 · **Contributors**: 3
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 2 · **Open PRs**: 2 · **Closed issues**: 2 · **Open issues**: 5 · **Commits**: 34
+- **Releases**: 0 · **Merged PRs**: 2 · **Open PRs**: 2 · **Closed issues**: 2 · **Open issues**: 5 · **Commits**: 37
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 1 | 5 |
-| last60d | 2026-10-25 | 0 | 0 | 1 | 0 | 1 | 5 |
-| 90d | 2026-09-25 | 0 | 0 | 1 | 0 | 1 | 5 |
-| last180d | 2026-06-27 | 0 | 1 | 1 | 0 | 1 | 8 |
-| 360d | 2025-12-29 | 0 | 2 | 2 | 2 | 5 | 32 |
-| last720d | 2025-01-03 | 0 | 2 | 2 | 2 | 5 | 34 |
+| 30d | 2026-11-26 | 0 | 0 | 0 | 0 | 1 | 8 |
+| last60d | 2026-10-27 | 0 | 0 | 1 | 0 | 1 | 8 |
+| 90d | 2026-09-27 | 0 | 0 | 1 | 0 | 1 | 8 |
+| last180d | 2026-06-29 | 0 | 1 | 1 | 0 | 1 | 11 |
+| 360d | 2025-12-31 | 0 | 2 | 2 | 2 | 5 | 35 |
+| last720d | 2025-01-05 | 0 | 2 | 2 | 2 | 5 | 37 |
 
 ## Improve this data
 
@@ -58,4 +58,4 @@ Install metadata for pixel2motion lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:07:36Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:53:25Z._
